@@ -775,6 +775,24 @@ main, header, footer {
   border: 2px solid rgba(241, 240, 255, 0.28);
 }
 
+.video-card {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.video-player {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  max-height: 460px;
+  border-radius: var(--radius-sm);
+  background: #030614;
+  border: 1px solid rgba(197, 155, 255, 0.25);
+  object-fit: cover;
+  box-shadow: 0 12px 30px rgba(2, 4, 18, 0.65);
+}
+
 /* ==========================================================================
    WAITLIST BANNER & FORMS
    ========================================================================== */
